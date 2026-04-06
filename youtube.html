@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi plataforma multimedia</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <h1 class="yt">YOUTB</h1>
+        <h1 class="my">my</h1>
+    </div>
+
+    <form class="buscador" action="https://www.youtube.com/results" method="get">
+        <input type="text" name="search_query" placeholder="Buscar en YouTube">
+        <button type="submit">🔍</button>
+    </form>
+</header>
+
+<nav>
+    <h2>Explorar</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#musica">Música</a></li>
+        <li><a href="#galeria">Recomendaciones</a></li>
+        <li><a href="#noticias">Noticias</a></li>
+        <li><a href="#deportes">Deportes</a></li>
+    </ul>
+</nav>
+
+<main>
+
+    <section id="home">
+        <h1>HOME</h1>
+        <hr>
+        <img src="img/2dbcf578101b43249c6aa3f009d4b97f.jpg" alt="Banner principal">
+        <a href="https://youtu.be/cHHLHGNpCSA" class="boton">
+            Lo más escuchado de Avicii
+        </a>
+    </section>
+
+    <section class="iconos">
+        <h2>Explorar</h2>
+        <ul>
+            <li><a href="#musica"><img src="img/musica2.jpg" alt="Música"></a></li>
+            <li><a href="#noticias"><img src="img/news.jpg" alt="Noticias"></a></li>
+            <li><a href="#deportes"><img src="img/sport.jpg" alt="Deportes"></a></li>
+        </ul>
+    </section>
+
+    <section id="musica">
+        <h2>Música (Videos)</h2>
+
+        <article id="video1">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/UBRnPUnz5iU" allowfullscreen></iframe>
+            <h3>Ana Paula - Intuición</h3>
+            <p>Video musical oficial.</p>
+        </article>
+
+        <article id="video2">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/MgCqgMZtSKk" allowfullscreen></iframe>
+            <h3>Ana Paula - Si Lo Ves</h3>
+            <p>Producción ecuatoriana.</p>
+        </article>
+    </section>
+
+    <section id="video-local">
+    
+        <article>
+            <video width="400" controls>
+                <source src="video/videoplayback.mp4" type="video/mp4">
+            </video>
+            <h2><b>DISNEY</b></h2>
+            <h3>Gravity Falls l Episodio completo l Cazadores de Cabezas</h3>
+            <p>Mabel hace una estatua de cera de tamaño real.</p>
+        </article>
+    </section>
+        <h2>Publicidad</h2>
+
+        <article id="audio1">
+            <h3>Spotify</h3>
+            <iframe style="border-radius:12px"
+                src="https://open.spotify.com/embed/track/3n3Ppam7vgaVa1iaRUc9Lp"
+                width="300" height="152" frameborder="0"
+                allowfullscreen>
+            </iframe>
+        </article>
+
+    <section id="galeria">
+        <h2>Recomendaciones</h2>
+
+            <article>
+                <a href="#video2">
+                    <img src="img/anapaola.jpg" alt="si lo ves">
+                </a>
+                <h3>Ana Paula - Si Lo Ves</h3>
+            </article>
+
+            <article>
+                <a href="#video1">
+                    <img src="img/intu.jpg" alt="intuición">
+                </a>
+                <h3>Ana Paula - Intuición</h3>
+            </article>
+
+            <article>
+                <a href="#video3">
+                    <img src="img/ARTEMIS_1.jpg.jpeg" alt="Otro video">
+                </a>
+                <h3>Misión Artemis II</h3>
+            </article>
+    </section>
+
+    <section id="noticias">
+        <h2>Noticias</h2>
+
+        <article id="video3">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/c3Yvk0KtMVI" allowfullscreen></iframe>
+            <h3>Misión Artemis II</h3>
+            <p>Noticias espaciales.</p>
+        </article>
+    </section>
+
+    <section id="deportes">
+        <h2>Deportes</h2>
+
+        <article>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/l29j0OnztdU" allowfullscreen></iframe>
+            <h3>Ecuador vs Colombia</h3>
+            <p>Resumen del partido.</p>
+        </article>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Plataforma Multimedia | Proyecto MELANY QUILUMBA</p>
+</footer>
+
+</body>
+</html>
